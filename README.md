@@ -36,5 +36,5 @@ Olá! Sou o Felipe, sigo uma trajetória intensiva de formação técnica dupla:
 ---
 
 <p align="center">
-  <sub>Atualizado automaticamente em <!-- LAST_UPDATE:START -->01/12/2026<!-- LAST_UPDATE:END --></sub>
+  <sub>Atualizado automaticamente em <!-- LAST_UPDATE:START -->02/12/2026<!-- LAST_UPDATE:END --></sub>
 </p>
